@@ -1,0 +1,45 @@
+{
+    "name": "space-oss",
+    "version": "2026.1.4-oss",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+        "generate-licenses": "license-checker --json --customPath frontend/src/license-format.json --out frontend/public/licenses.json"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "@noble/secp256k1": "^1.5.0",
+        "@simplewebauthn/browser": "^13.2.2",
+        "@simplewebauthn/server": "^13.2.2",
+        "@tensorflow/tfjs": "^4.22.0",
+        "axios": "^1.13.2",
+        "bcryptjs": "^3.0.3",
+        "compression": "^1.8.1",
+        "dotenv": "^17.2.3",
+        "express": "^5.2.1",
+        "express-rate-limit": "^8.2.1",
+        "express-session": "^1.18.2",
+        "helmet": "^8.1.0",
+        "jsonwebtoken": "^9.0.3",
+        "mfm-js": "^0.25.0",
+        "multer": "^2.0.2",
+        "node-cron": "^4.2.1",
+        "nsfwjs": "^4.2.1",
+        "querystring": "^0.2.1",
+        "sequelize": "^6.37.7",
+        "sharp": "^0.34.5",
+        "socket.io": "^4.8.1",
+        "sqlite3": "^5.1.7",
+        "ua-parser-js": "^2.0.7",
+        "web-push": "^3.6.7",
+        "cheerio": "^1.0.0-rc.12"
+    },
+    "devDependencies": {
+        "license-checker": "^25.0.1",
+        "sequelize-cli": "^6.6.3"
+    }
+}

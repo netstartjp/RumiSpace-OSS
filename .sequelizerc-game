@@ -1,0 +1,8 @@
+const path = require('path');
+
+module.exports = {
+  'config': path.resolve('config', 'game-config.js'),
+  'models-path': path.resolve('game-models'),
+  'seeders-path': path.resolve('game-seeders'),
+  'migrations-path': path.resolve('game-migrations')
+};

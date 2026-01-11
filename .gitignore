@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database files (SQLite)
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+db_check_full.json
+db_tables_check.txt
+federation_test.sqlite
+
+# Backups and Logs
+backups/
+logs/
+*.log
+npm-debug.log*
+
+# User Content
+uploads/
+frontend/public/uploads/
+
+# Build artifacts
+dist/
+coverage/
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Scripts/Temp
+

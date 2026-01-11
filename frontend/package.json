@@ -1,0 +1,43 @@
+{
+    "name": "frontend",
+    "private": true,
+    "version": "2026.1.4-oss",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@emotion/react": "^11.14.0",
+        "@emotion/styled": "^11.14.1",
+        "@hcaptcha/react-hcaptcha": "^1.17.1",
+        "@mui/icons-material": "^7.3.6",
+        "@mui/lab": "^7.0.1-beta.20",
+        "@mui/material": "^7.3.6",
+        "@simplewebauthn/browser": "^13.2.2",
+        "@vitejs/plugin-react": "^5.1.2",
+        "axios": "^1.13.2",
+        "date-fns": "^4.1.0",
+        "html2canvas": "^1.4.1",
+        "i18next": "^25.7.3",
+        "i18next-browser-languagedetector": "^8.2.0",
+        "jwt-decode": "^4.0.0",
+        "qrcode.react": "^4.2.0",
+        "react-i18next": "^16.5.0",
+        "react-markdown": "^10.1.0",
+        "react-player": "^3.4.0",
+        "react-router-dom": "^7.11.0",
+        "remark-breaks": "^4.0.0",
+        "remark-gfm": "^4.0.1",
+        "socket.io-client": "^4.8.1",
+        "hls.js": "^1.5.18"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.1",
+        "@types/react": "^19.2.7",
+        "@types/react-dom": "^19.2.3",
+        "typescript": "~5.9.3",
+        "vite": "^7.2.4"
+    }
+}
